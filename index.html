@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Celebration Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="giftOverlay" class="gift-container">
+    
+    <div class="star-sky"></div>
+
+    <div class="gift-box">
+        <span class="gift-emoji">🎁</span>
+        <div class="explosion-effect">✨</div>
+    </div>
+    <p class="gift-hint">🌟 Klik kadonya 🌟</p>
+</div>
+
+    <div class="slime-bg"></div>
+
+<div class="lavender-garden">
+    <span class="lavender-emoji" style="--d: 1; --s: 1.2rem; left: 8%;">🪻</span>
+    <span class="lavender-emoji" style="--d: 2; --s: 1.8rem; left: 15%;">🪻</span>
+    <span class="lavender-emoji" style="--d: 3; --s: 1.5rem; right: 12%;">🪻</span>
+    <span class="lavender-emoji" style="--d: 4; --s: 2rem; right: 6%;">🪻</span>
+</div>
+
+    <main class="main-container">
+        <header class="header-text">
+            <p class="subtitle">Happy Birthday For You 💐</p>
+            <h1 class="date-title">Mola Hidra</h1>
+        </header>
+
+        <div class="photo-frame">
+            <img src="mola.jpeg" alt="Kenangan Kelas" class="profile-img">
+        </div>
+
+        <button class="btn-open" onclick="openOverlay()">Buka Pesan</button>
+    </main>
+
+    <div id="secretOverlay" class="overlay">
+        <div class="overlay-card">
+            <div class="card-content" onclick="skipTyping()" style="cursor: pointer;">
+                <p id="typingText"></p>
+            </div>
+            <button class="btn-close" onclick="closeOverlay()">Tutup</button>
+        </div>
+    </div>
+ <audio id="bgMusic" src="hbd.mpeg"
+    loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
